@@ -1,0 +1,40 @@
+/* Paleta Chocolates Para Ti */
+:root {
+  --cacao-oscuro: #3E2723;
+  --cacao-medio: #6D4C41;
+  --guayaba: #E83A3A;
+  --crema: #FFF8F0;
+  --dorado: #FFD700;
+  --sombra: rgba(62, 39, 35, 0.15);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--crema);
+  color: var(--cacao-oscuro);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+/* Animaciones */
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 0 0 rgba(232, 58, 58, 0.7); }
+  70% { box-shadow: 0 0 0 10px rgba(232, 58, 58, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(232, 58, 58, 0); }
+}

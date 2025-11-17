@@ -1,0 +1,17 @@
+/* En App.css */
+
+.loading-screen {
+  position: fixed; /* Ocupa toda la pantalla */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #000; /* Fondo negro */
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; /* Por encima de todo */
+  font-size: 1.5rem;
+}

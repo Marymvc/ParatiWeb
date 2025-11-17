@@ -1,0 +1,117 @@
+.producto-mes {
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, var(--crema) 0%, #FFF5E6 100%);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.badge-destacado {
+  background: linear-gradient(45deg, var(--guayaba), #FF6B6B);
+  color: white;
+  padding: 0.8rem 2rem;
+  border-radius: 25px;
+  font-weight: 700;
+  display: inline-block;
+  margin-bottom: 2rem;
+  animation: pulse-glow 2s infinite;
+}
+
+.grid-producto {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.imagen-producto img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px var(--sombra);
+  transition: transform 0.5s;
+}
+
+.imagen-producto img:hover {
+  transform: rotate(-2deg) scale(1.02);
+}
+
+.info-producto h1 {
+  font-size: 3rem;
+  color: var(--cacao-oscuro);
+  margin-bottom: 1rem;
+}
+
+.descripcion-larga {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: var(--cacao-medio);
+}
+
+.caracteristicas, .ingredientes-lista {
+  margin-bottom: 1.5rem;
+}
+
+.ingredientes-lista ul {
+  list-style: none;
+}
+
+.ingredientes-lista li {
+  padding: 0.3rem 0;
+}
+
+.acciones {
+  margin-top: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.precio-destacado {
+  font-size: 2.5rem;
+  color: var(--guayaba);
+  font-weight: bold;
+}
+
+.btn-primario {
+  background: linear-gradient(45deg, var(--guayaba), #FF6B6B);
+  color: white;
+  padding: 1rem 3rem;
+  font-size: 1.1rem;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-primario:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(232, 58, 58, 0.4);
+}
+
+/* Estilos para el mensaje de carga */
+.loading {
+  background-color: #000000; /* Fondo negro */
+  color: #FFFFFF; /* Texto blanco */
+  padding: 4rem 2rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+/* Opcional: añadir animación de puntos */
+.loading::after {
+  content: '...';
+  animation: dots 1.5s infinite;
+}
+
+@keyframes dots {
+  0%, 20% { content: '.'; }
+  40% { content: '..'; }
+  60%, 100% { content: '...'; }
+}

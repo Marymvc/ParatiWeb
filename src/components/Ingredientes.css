@@ -1,0 +1,52 @@
+.ingredientes {
+  padding: 4rem 2rem;
+  background: white;
+}
+
+.ingredientes h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--cacao-oscuro);
+}
+
+.ingredientes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.ingrediente-card {
+  background: var(--crema);
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.ingrediente-card:hover {
+  transform: translateY(-10px);
+  border-color: var(--guayaba);
+  box-shadow: 0 15px 30px var(--sombra);
+}
+
+.ingrediente-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+}
+
+.ingrediente-card h3 {
+  color: var(--cacao-oscuro);
+  margin-bottom: 0.5rem;
+  font-size: 1.2rem;
+}
+
+.ingrediente-card p {
+  color: var(--cacao-medio);
+  font-size: 0.95rem;
+}

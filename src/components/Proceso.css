@@ -1,0 +1,77 @@
+.proceso {
+  padding: 4rem 2rem;
+  background: var(--crema);
+}
+
+.proceso h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  color: var(--cacao-oscuro);
+}
+
+.proceso-timeline {
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.proceso-timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--cacao-medio);
+  transform: translateX(-50%);
+}
+
+.paso {
+  display: flex;
+  align-items: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.paso:nth-child(odd) {
+  flex-direction: row-reverse;
+}
+
+.paso:nth-child(odd) .paso-content {
+  text-align: right;
+}
+
+.paso-numero {
+  width: 60px;
+  height: 60px;
+  background: var(--guayaba);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+}
+
+.paso-content {
+  width: 45%;
+  background: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px var(--sombra);
+}
+
+.paso-content h3 {
+  color: var(--cacao-oscuro);
+  margin-bottom: 0.5rem;
+}
+
+.paso-content p {
+  color: var(--cacao-medio);
+}

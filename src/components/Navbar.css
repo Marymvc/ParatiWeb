@@ -1,0 +1,96 @@
+/* Navbar principal */
+.navbar {
+  background: linear-gradient(90deg, var(--cacao-oscuro) 0%, var(--cacao-medio) 100%);
+  padding: 1rem 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 4px 12px var(--sombra);
+}
+
+/* Contenedor FLEX - CORREGIDO */
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between; /* Separa logo y menú */
+  align-items: center; /* Alinea verticalmente */
+  padding: 0 2rem;
+  gap: 2rem; /* Espacio entre logo y menú */
+}
+
+/* Logo con imagen y texto */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-decoration: none;
+  flex-shrink: 0; /* Evita que el logo se encoja */
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+  transition: transform 0.3s;
+}
+
+.logo-img:hover {
+  transform: scale(1.1) rotate(-5deg);
+}
+
+.logo h2 {
+  color: var(--crema);
+  font-size: 1.5rem;
+  margin: 0;
+  white-space: nowrap; /* Evita que el texto se rompa */
+}
+
+/* Menú de navegación - CORREGIDO */
+.nav-menu {
+  display: flex; /* MUY IMPORTANTE: Flex horizontal */
+  list-style: none;
+  gap: 1.5rem; /* Espacio entre items */
+  margin: 0;
+  padding: 0;
+  align-items: center; /* Alinea verticalmente */
+}
+
+/* Cada item del menú */
+.nav-menu li {
+  display: inline-block; /* Asegura que se queden en línea */
+  margin: 0;
+  padding: 0;
+}
+
+/* Links del menú */
+.nav-menu a {
+  color: var(--crema);
+  font-weight: 500;
+  transition: all 0.3s;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  white-space: nowrap; /* Evita que el texto se rompa */
+  display: block;
+}
+
+.nav-menu a:hover {
+  background-color: var(--guayaba);
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE: Para móviles */
+@media (max-width: 768px) {
+  .nav-container {
+    flex-wrap: wrap; /* Permite que se rompa en móviles */
+    justify-content: center;
+  }
+  
+  .nav-menu {
+    gap: 1rem;
+    margin-top: 1rem;
+  }
+  
+  .logo h2 {
+    font-size: 1.2rem;
+  }
+}
